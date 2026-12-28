@@ -45,9 +45,9 @@ export function Nav() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-lg">
       <div className="progress" aria-hidden="true" />
       <nav className="wrap flex h-16 items-center justify-between gap-3">
-        <a href="#top" className="font-display text-lg font-bold">
-          {profile.name}
-        </a>
+        <a href="#top" className="min-w-0 font-display text-xs font-bold leading-snug sm:text-sm xl:text-base">
+  Full-Stack · Data Science &amp; ML · Network Security
+</a>
         <div className="flex items-center gap-1">
           <div className="hidden items-center gap-1 lg:flex">{links}</div>
           <button type="button" onClick={toggleTheme} aria-label="Switch between light and dark" className="icon-btn border-0">
