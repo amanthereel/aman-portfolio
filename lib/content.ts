@@ -1,9 +1,9 @@
 // All the text and links on the site live here. Edit this file to update the portfolio.
 export const profile = {
   name: "Aman Kumar Sah",
-  headline: "I build systems that turn field data into clear decisions.",
+    headline: "I build well designed, architected, maintainable & scalable systems.",
   intro:
-    "Final-year BCS (Hons) student in Kathmandu. I work across full-stack development, machine learning and data visualization, on problems such as wildlife conflict, floods, disasters and road safety.",
+    "Final-year BCS (Hons) student in Kathmandu with hands-on experience developing full-stack systems and skilled in Java, Python, Data Science & ML, particularly Neural Networks, CNN and Deep Learning. I have practical experience in UI/UX, networking and cloud, and focus on building scalable, maintainable and well-architected systems and research. Apart from my technical background, I have experience in teaching and the MIS department in an academic organization.",
   email: "amanshah0120@gmail.com",
   github: "https://github.com/amanthereel",
   linkedin: "https://www.linkedin.com/in/amansah0101",
