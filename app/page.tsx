@@ -42,9 +42,18 @@ export default function Portfolio() {
           </svg>
           <div className="wrap relative flex min-h-[calc(100svh-4rem)] flex-col-reverse items-center justify-center gap-10 py-14 md:flex-row md:justify-between">
             <div className="intro flex max-w-2xl flex-col items-start gap-5">
-              <p className="text-lg font-semibold text-primary">
-                <Greeting />, welcome. I&apos;m
-              </p>
+              <div className="flex items-center gap-3 text-lg font-semibold text-primary">
+                <img
+                  src={profile.photo}
+                  alt={profile.name}
+                  width={48}
+                  height={48}
+                  className="size-12 rounded-full object-cover object-[50%_20%] md:hidden"
+                />
+                <p>
+                  <Greeting />, welcome. I&apos;m
+                </p>
+              </div>
               <h1 className="font-display text-[clamp(2.5rem,7vw,4.25rem)] font-bold leading-[1.05] tracking-tight">{profile.name}</h1>
               <p className="font-display text-[clamp(1.35rem,3vw,1.875rem)] font-medium leading-snug text-primary">{profile.headline}</p>
               <p className="max-w-xl leading-relaxed text-muted-foreground">{profile.intro}</p>
@@ -63,7 +72,7 @@ export default function Portfolio() {
                 <Download size={16} /> Download CV
               </a>
             </div>
-            <div className="portrait shrink-0">
+            <div className="portrait hidden shrink-0 md:block">
               <img src={profile.photo} alt={profile.name} width={340} height={340} fetchPriority="high" />
             </div>
           </div>
