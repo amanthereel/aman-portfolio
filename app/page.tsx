@@ -46,9 +46,9 @@ export default function Portfolio() {
                 <img
                   src={profile.photo}
                   alt={profile.name}
-                  width={48}
-                  height={48}
-                  className="size-12 rounded-full object-cover object-[50%_20%] md:hidden"
+                  width={62}
+                  height={62}
+                  className="size-[62px] rounded-full object-cover object-[50%_20%] md:hidden"
                 />
                 <p>
                   <Greeting />, welcome. I&apos;m
