@@ -4,6 +4,7 @@ import { Greeting } from "@/components/portfolio/greeting"
 import { Reveal } from "@/components/portfolio/reveal"
 import { ToolsMarquee } from "@/components/portfolio/tools-marquee"
 import { ProjectVisual } from "@/components/portfolio/project-visual"
+import { MusicPlayer } from "@/components/portfolio/music-player"
 import { certification, education, experience, languages, profile, projects, skillGroups } from "@/lib/content"
 
 function Socials() {
@@ -22,6 +23,7 @@ function Socials() {
 export default function Portfolio() {
   return (
     <div id="top" className="min-h-screen bg-background text-foreground">
+      <MusicPlayer />
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:bg-card focus:p-3">
         Skip to content
       </a>

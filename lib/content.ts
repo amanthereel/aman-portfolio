@@ -10,6 +10,7 @@ export const profile = {
   photo: "/aman.jpg",
   cv: "/Aman_Kumar_Sah_CV.pdf",
   site: "https://amankumarsah1.com.np",
+  youtubeMusic: "oPA0z4W-kcU",
 }
 
 export const nav = [
